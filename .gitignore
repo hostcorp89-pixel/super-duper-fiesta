@@ -1,34 +1,28 @@
-# Gradle files
-.gradle/
+```
+# Android build artifacts
 build/
+.gradle/
+*.apk
+*.aar
+*.jar
+
+# Compressed archives
+*.zip
 
 # Local configuration file (sdk path, etc)
 local.properties
 
-# Log/OS Files
+# Android Studio
+.idea/
+*.iml
+*.iws
 *.log
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# Gradle
+.gradle/
+gradle-wrapper.jar
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+# Temporary files
+*.tmp
+*.temp
+```
