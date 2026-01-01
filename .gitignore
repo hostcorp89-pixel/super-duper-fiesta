@@ -1,28 +1,32 @@
 ```
-# Android build artifacts
-build/
-.gradle/
-*.apk
-*.aar
-*.jar
-
-# Compressed archives
-*.zip
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Android Studio
-.idea/
-*.iml
-*.iws
-*.log
-
 # Gradle
 .gradle/
-gradle-wrapper.jar
+build/
+target/
 
-# Temporary files
+# Wrapper
+.wrapper/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Temp files
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
 ```
+ig26-webview-app-complete.zip
+
+webview-app.zip
